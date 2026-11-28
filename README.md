@@ -1,8 +1,10 @@
-# Code for "A Reduced-Order Coupled Haemodynamic–Coagulation Model of Pulsatile Thrombus Growth"
+# "A Reduced-Order Coupled Haemodynamic–Coagulation Model of Pulsatile Thrombus Growth"
 
 Dr. Arkaprovo Ghosal
 
-This folder regenerates every number, figure and table of the manuscript.
+Blood flow can initiate coagulation, regulate thrombus growth, and change the downstream pulse as the lumen narrows. Computationally resolving these coupled processes over many cardiac cycles is demanding. We develop a reduced-order model of a compliant arterial segment that combines pulse-wave hemodynamics, coagulation in a thin near-wall reaction layer, and diffuse-interface thrombus growth with shear-driven erosion. The flowing lumen and porous thrombus form parallel hydraulic paths, while shear-dependent exchange couples the reactive wall to the flowing core. Three linked predictions follow. First, a thrombotic reproduction number R_T identifies the tissue-factor threshold and estimates the lag to thrombin generation. A finite-horizon ignition criterion classifies 42 numerical runs correctly, with a median lag-time error of 12%. Second, the growth–erosion balance predicts the plateau occupancy within 0.02 and separates mural from occluding outcomes across the simulated conditions. Third, a blockage number organises changes in mean outflow across 67 runs, with a maximum reported deviation of 3.7%. After 30 min of simulated growth in the baseline case, mean outflow decreases by 10.7%, first-harmonic amplitude by 15.4%, and peak-to-trough amplitude by 39.8%. The numerical model is checked against a high-accuracy steady-flow reference, linear wave theory, mesh refinement, and a mechanical energy balance. These results connect biochemical ignition, mechanical stability, and pulsatile-flow response, while remaining mechanistic predictions rather than clinically validated estimates.
+
+# This code regenerates every critical number and figure of the manuscript.
 
 ## Requirements
 Python 3.10+ with numpy, scipy, matplotlib and a C compiler.
