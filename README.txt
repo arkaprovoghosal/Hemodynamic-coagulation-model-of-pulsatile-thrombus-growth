@@ -24,7 +24,7 @@ cd solver
 gcc -O3 -march=native -shared -fPIC -o libfast2.so fast.c -lm
 python3 ../analysis/theory.py
 bash run_all.sh                     # about 4.5 h on two cores
-cd ../figscripts && for i in 1 2 3 4 5 6 7 8; do python3 fig i.py; done
+cd ../figscripts && for i=1:8; do python3 fig i.py; done
 cd ../pptx && python3 build_deck.py
 
 Run each script from its own folder; For outputs go to ../data and ../figs. Set PAPER1_ROOT to use another location.
