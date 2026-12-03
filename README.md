@@ -15,7 +15,6 @@ Python 3.10+ with numpy, scipy, matplotlib and a C compiler.
 | `solver/` | `fast.c` (Hemodynamics, Windkessel, core and wall-layer chemistry); `model.py` (parameters, adaptive slow-time acceleration, Cahn–Hilliard and Va updates); `experiments.py`, `regime_ckpt.py`, `extra_regime.py` (all simulation groups); `verify.py`; `run_all.sh` |
 | `analysis/` | `theory.py` (ignition criterion, Proposition 3); `plateau.py` (growth–erosion balance and blockage numbers, Section 4.2) |
 | `figscripts/` | `fig1.py` … `fig8.py` and the house style `style3.py` |
-| `build/` | manuscript source and assembly (Word and PDF) |
 
 ## Running
 
@@ -25,4 +24,3 @@ python3 ../analysis/theory.py
 bash run_all.sh                     # about 4.5 h on two cores
 cd ../figscripts && for i in 1 2 3 4 5 6 7 8; do python3 fig$i.py; done
 
-Run each script from its own folder; outputs go to `../data` and `../figs`. Set `PAPER1_ROOT` to use another location.
